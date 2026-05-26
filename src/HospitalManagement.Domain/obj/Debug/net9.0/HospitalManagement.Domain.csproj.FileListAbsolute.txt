@@ -1,0 +1,12 @@
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\bin\Debug\net9.0\HospitalManagement.Domain.deps.json
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\bin\Debug\net9.0\HospitalManagement.Domain.dll
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\bin\Debug\net9.0\HospitalManagement.Domain.pdb
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\HospitalManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\HospitalManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\HospitalManagement.Domain.AssemblyInfo.cs
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\HospitalManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\HospitalManagement.Domain.sourcelink.json
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\HospitalManagement.Domain.dll
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\refint\HospitalManagement.Domain.dll
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\HospitalManagement.Domain.pdb
+C:\Users\javier\Documents\Lab 10\HospitalManagement\src\HospitalManagement.Domain\obj\Debug\net9.0\ref\HospitalManagement.Domain.dll
